@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_splash">
+
+    <fragment
+        android:id="@+id/navigation_splash"
+        android:name="es.mefn.cafe2026.ui.Splash"
+        android:label="fragment_splash_screen"
+        tools:layout="@layout/fragment_splash_screen" >
+        <action
+            android:id="@+id/action_splash_to_registrar"
+            app:destination="@id/navigation_registrar" />
+        <action
+            android:id="@+id/action_splash_to_login"
+            app:destination="@id/navigation_login" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_menu2"
+        android:name="es.mefn.cafe2026.ui.Menu"
+        android:label="fragment_menu"
+        tools:layout="@layout/fragment_menu" />
+    <fragment
+        android:id="@+id/navigation_login"
+        android:name="es.mefn.cafe2026.ui.Login"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_login_to_inicio"
+            app:destination="@id/navigation_inicio" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_registrar"
+        android:name="es.mefn.cafe2026.ui.Registrar"
+        android:label="fragment_registrar"
+        tools:layout="@layout/fragment_registrar" >
+        <action
+            android:id="@+id/action_registrar_to_inicio"
+            app:destination="@id/navigation_inicio" />
+        <action
+            android:id="@+id/action_registrar_to_verificar"
+            app:destination="@id/navigation_verificar" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_carrito"
+        android:name="es.mefn.cafe2026.ui.Carrito"
+        android:label="fragment_carrito"
+        tools:layout="@layout/fragment_carrito" />
+    <fragment
+        android:id="@+id/navigation_favorito"
+        android:name="es.mefn.cafe2026.ui.Favorito"
+        android:label="fragment_favorito"
+        tools:layout="@layout/fragment_favorito" />
+    <fragment
+        android:id="@+id/navigation_inicio"
+        android:name="es.mefn.cafe2026.ui.Inicio"
+        android:label="fragment_inicio"
+        tools:layout="@layout/fragment_inicio" >
+        <action
+            android:id="@+id/action_inicio_to_menu2"
+            app:destination="@id/navigation_menu2" />
+        <action
+            android:id="@+id/action_inicio_to_favorito"
+            app:destination="@id/navigation_favorito" />
+        <action
+            android:id="@+id/action_inicio_to_perfil"
+            app:destination="@id/navigation_perfil" />
+        <action
+            android:id="@+id/action_inicio_to_carrito"
+            app:destination="@id/navigation_carrito" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_perfil"
+        android:name="es.mefn.cafe2026.ui.Perfil"
+        android:label="fragment_perfil"
+        tools:layout="@layout/fragment_perfil" />
+    <fragment
+        android:id="@+id/navigation_verificar"
+        android:name="es.mefn.cafe2026.ui.Verificar"
+        android:label="fragment_verificar"
+        tools:layout="@layout/fragment_verificar" />
+</navigation>
